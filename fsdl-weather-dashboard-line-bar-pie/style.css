@@ -1,0 +1,30 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #89f7fe, #66a6ff);
+    text-align: center;
+    color: #333;
+}
+
+h1 {
+    margin: 20px;
+    color: #0b3c91;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.chart-box {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+canvas {
+    max-width: 100%;
+}

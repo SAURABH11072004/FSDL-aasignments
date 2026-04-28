@@ -1,0 +1,36 @@
+body{
+    background: linear-gradient(to right, #e0f2fe, #dbeafe);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-heading{
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+.sub-heading{
+    color: #4b5563;
+    font-size: 18px;
+}
+
+.product-card{
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+    margin-bottom: 30px;
+}
+
+.product-card:hover{
+    transform: scale(1.04);
+}
+
+.product-card img{
+    height: 220px;
+    object-fit: cover;
+}
+
+.price{
+    color: green;
+    font-size: 22px;
+    font-weight: bold;
+}

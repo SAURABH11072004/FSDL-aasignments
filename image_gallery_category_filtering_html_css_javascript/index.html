@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery Category Filtering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery-box">
+        <h1>Image Gallery with Category Filtering</h1>
+        <p>Select category to filter images dynamically</p>
+
+        <div class="filter-buttons">
+            <button onclick="filterImages('all')">All</button>
+            <button onclick="filterImages('nature')">Nature</button>
+            <button onclick="filterImages('technology')">Technology</button>
+            <button onclick="filterImages('architecture')">Architecture</button>
+        </div>
+
+        <div class="gallery-container">
+
+            <div class="gallery-item nature">
+                <img src="images/nature1.jpg">
+                <div class="caption">Nature View 1</div>
+            </div>
+
+            <div class="gallery-item nature">
+                <img src="images/nature2.jpg">
+                <div class="caption">Nature View 2</div>
+            </div>
+
+            <div class="gallery-item technology">
+                <img src="images/tech1.jpg">
+                <div class="caption">Technology 1</div>
+            </div>
+
+            <div class="gallery-item technology">
+                <img src="images/tech2.jpg">
+                <div class="caption">Technology 2</div>
+            </div>
+
+            <div class="gallery-item architecture">
+                <img src="images/arch1.jpg">
+                <div class="caption">Architecture 1</div>
+            </div>
+
+            <div class="gallery-item architecture">
+                <img src="images/arch2.jpg">
+                <div class="caption">Architecture 2</div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

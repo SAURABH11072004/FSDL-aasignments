@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Dashboard</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Attendance Distribution Dashboard</h1>
+<p class="subtitle">Pie / Doughnut Chart Visualization of Student Attendance</p>
+
+<div class="card">
+    
+    <!-- Chart -->
+    <canvas id="attendanceChart"></canvas>
+
+    <!-- Stats Boxes -->
+    <div class="stats">
+        <div class="box present">
+            <h2>Present</h2>
+            <p>75%</p>
+        </div>
+
+        <div class="box absent">
+            <h2>Absent</h2>
+            <p>15%</p>
+        </div>
+
+        <div class="box leave">
+            <h2>Leave</h2>
+            <p>10%</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

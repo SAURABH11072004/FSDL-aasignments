@@ -1,0 +1,35 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 0.5s;
+}
+
+/* Light Theme */
+.light-mode{
+    background: linear-gradient(to right, #dbeafe, #eff6ff);
+    color: #111827;
+}
+
+/* Dark Theme */
+.dark-mode{
+    background: linear-gradient(to right, #111827, #1f2937);
+    color: white;
+}
+
+.main-card{
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.light-mode .main-card{
+    background: white;
+    color: #111827;
+}
+
+.dark-mode .main-card{
+    background: #374151;
+    color: white;
+}
+
+#heading{
+    font-weight: bold;
+}

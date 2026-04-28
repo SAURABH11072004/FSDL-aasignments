@@ -1,0 +1,49 @@
+body{
+    background: linear-gradient(to right, #e0f2fe, #dbeafe);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-heading{
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+.sub-heading{
+    color: #4b5563;
+    font-size: 18px;
+}
+
+.pricing-card{
+    border-radius: 20px;
+    transition: 0.4s;
+    background: white;
+}
+
+.pricing-card:hover{
+    transform: scale(1.05);
+}
+
+.pricing-card h2{
+    font-size: 40px;
+    color: #2563eb;
+    margin: 20px 0;
+}
+
+.duration{
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.pricing-card ul li{
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+.premium{
+    background: #2563eb;
+    color: white;
+}
+
+.premium h2{
+    color: white;
+}

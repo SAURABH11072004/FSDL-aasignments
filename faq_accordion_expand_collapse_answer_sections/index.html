@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Accordion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Frequently Asked Questions</h1>
+        <p>Click on any question to expand or collapse the answer</p>
+
+        <div class="faq-item">
+            <div class="question" onclick="toggleAnswer(0)">
+                What is Full Stack Development?
+            </div>
+            <div class="answer">
+                Full Stack Development refers to working on both frontend and backend technologies of a web application.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="question" onclick="toggleAnswer(1)">
+                Why is JavaScript used in frontend?
+            </div>
+            <div class="answer">
+                JavaScript is used to add interactivity, dynamic content updates, DOM manipulation and event handling in webpages.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="question" onclick="toggleAnswer(2)">
+                What is Bootstrap?
+            </div>
+            <div class="answer">
+                Bootstrap is a CSS framework used to create responsive and pre-designed user interface components quickly.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="question" onclick="toggleAnswer(3)">
+                What is localStorage?
+            </div>
+            <div class="answer">
+                localStorage is browser-side storage that stores key-value data permanently until manually removed.
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

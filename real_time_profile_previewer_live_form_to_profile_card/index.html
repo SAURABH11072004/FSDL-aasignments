@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Time Profile Previewer</title>
+
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container mt-5">
+
+        <div class="text-center mb-5">
+            <h1 class="main-heading">Real-Time Profile Previewer</h1>
+            <p class="sub-heading">User Form Input Instantly Reflected in Profile Card</p>
+        </div>
+
+        <div class="row">
+
+            <!-- Form Section -->
+            <div class="col-md-6">
+                <div class="card shadow-lg p-4 form-card">
+                    <h3 class="mb-4">Enter Profile Details</h3>
+
+                    <div class="mb-3">
+                        <label>Full Name</label>
+                        <input type="text" id="nameInput" class="form-control" placeholder="Enter Name" oninput="updateProfile()">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Email Address</label>
+                        <input type="email" id="emailInput" class="form-control" placeholder="Enter Email" oninput="updateProfile()">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Short Bio</label>
+                        <textarea id="bioInput" class="form-control" rows="3" placeholder="Enter Bio" oninput="updateProfile()"></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Profile Image URL</label>
+                        <input type="text" id="imageInput" class="form-control" placeholder="Paste Image URL" oninput="updateProfile()">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Preview Card -->
+            <div class="col-md-6">
+                <div class="card shadow-lg p-4 profile-card text-center">
+                    <img src="https://via.placeholder.com/150" id="previewImage" class="profile-img mb-3">
+
+                    <h3 id="previewName">Your Name</h3>
+                    <p id="previewEmail">yourmail@example.com</p>
+                    <p id="previewBio">Your short bio will appear here...</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Shopping Cart System</h1>
+        <p>Increase or decrease quantity and total updates automatically</p>
+
+        <!-- Header -->
+        <div class="cart-item header-row">
+            <strong>Product</strong>
+            <strong>-</strong>
+            <strong>Qty</strong>
+            <strong>+</strong>
+            <strong>Subtotal</strong>
+        </div>
+
+        <!-- Product 1 -->
+        <div class="cart-item">
+            <span>Wireless Mouse - ₹500</span>
+            <button onclick="changeQty(0,-1)">-</button>
+            <span id="qty0">1</span>
+            <button onclick="changeQty(0,1)">+</button>
+            <span id="sub0">₹500</span>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="cart-item">
+            <span>Keyboard - ₹800</span>
+            <button onclick="changeQty(1,-1)">-</button>
+            <span id="qty1">1</span>
+            <button onclick="changeQty(1,1)">+</button>
+            <span id="sub1">₹800</span>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="cart-item">
+            <span>Headphones - ₹1200</span>
+            <button onclick="changeQty(2,-1)">-</button>
+            <span id="qty2">1</span>
+            <button onclick="changeQty(2,1)">+</button>
+            <span id="sub2">₹1200</span>
+        </div>
+
+        <h2 id="grandTotal">Grand Total: ₹2500</h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

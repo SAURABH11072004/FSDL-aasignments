@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-box">
+        <h1>JavaScript Quiz Application</h1>
+        <p>Answer all questions and view your final score</p>
+
+        <!-- Question 1 -->
+        <div class="question-block">
+            <h3>1. Which language is used for webpage interactivity?</h3>
+            <label><input type="radio" name="q1" value="a"> HTML</label><br>
+            <label><input type="radio" name="q1" value="b"> CSS</label><br>
+            <label><input type="radio" name="q1" value="c"> JavaScript</label><br>
+            <label><input type="radio" name="q1" value="d"> SQL</label>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question-block">
+            <h3>2. Which tag is used for JavaScript code in HTML?</h3>
+            <label><input type="radio" name="q2" value="a"> &lt;style&gt;</label><br>
+            <label><input type="radio" name="q2" value="b"> &lt;script&gt;</label><br>
+            <label><input type="radio" name="q2" value="c"> &lt;head&gt;</label><br>
+            <label><input type="radio" name="q2" value="d"> &lt;meta&gt;</label>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question-block">
+            <h3>3. Which function is used to display output in browser popup?</h3>
+            <label><input type="radio" name="q3" value="a"> print()</label><br>
+            <label><input type="radio" name="q3" value="b"> alert()</label><br>
+            <label><input type="radio" name="q3" value="c"> echo()</label><br>
+            <label><input type="radio" name="q3" value="d"> scanf()</label>
+        </div>
+
+        <button onclick="submitQuiz()">Submit Quiz</button>
+
+        <h2 id="scoreDisplay">Final Score: </h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

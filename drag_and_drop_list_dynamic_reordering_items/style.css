@@ -1,0 +1,39 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #dbeafe, #eff6ff);
+}
+
+.container{
+    width: 50%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+h1{
+    color: #1d4ed8;
+}
+
+#dragList{
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+}
+
+.list-item{
+    background: white;
+    margin: 15px 0;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    cursor: grab;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.list-item:hover{
+    background: #dbeafe;
+}
+
+.dragging{
+    opacity: 0.5;
+}

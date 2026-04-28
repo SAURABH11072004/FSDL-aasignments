@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Toggle Interface</title>
+
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container mt-5">
+
+        <!-- Heading -->
+        <div class="text-center mb-5">
+            <h1 class="main-heading">Subscription Pricing Plans</h1>
+            <p class="sub-heading">Switch between Monthly and Yearly Billing</p>
+        </div>
+
+        <!-- Toggle Buttons -->
+        <div class="text-center mb-5">
+            <button class="btn btn-primary px-4 me-3" onclick="showMonthly()">Monthly Plan</button>
+            <button class="btn btn-success px-4" onclick="showYearly()">Yearly Plan</button>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card pricing-card shadow-lg text-center p-4">
+                    <h3>Basic</h3>
+                    <h2 id="basicPrice">₹199</h2>
+                    <p class="duration" id="basicDuration">per month</p>
+                    <ul class="list-unstyled">
+                        <li>1 User Access</li>
+                        <li>Email Support</li>
+                        <li>5GB Storage</li>
+                    </ul>
+                    <button class="btn btn-outline-primary">Choose Plan</button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card pricing-card shadow-lg text-center p-4 premium">
+                    <h3>Standard</h3>
+                    <h2 id="standardPrice">₹499</h2>
+                    <p class="duration" id="standardDuration">per month</p>
+                    <ul class="list-unstyled">
+                        <li>5 User Access</li>
+                        <li>Priority Support</li>
+                        <li>25GB Storage</li>
+                    </ul>
+                    <button class="btn btn-light">Choose Plan</button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card pricing-card shadow-lg text-center p-4">
+                    <h3>Premium</h3>
+                    <h2 id="premiumPrice">₹999</h2>
+                    <p class="duration" id="premiumDuration">per month</p>
+                    <ul class="list-unstyled">
+                        <li>Unlimited Users</li>
+                        <li>24x7 Support</li>
+                        <li>100GB Storage</li>
+                    </ul>
+                    <button class="btn btn-outline-primary">Choose Plan</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

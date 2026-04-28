@@ -1,0 +1,47 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #dbeafe, #eff6ff);
+    margin: 0;
+    padding: 0;
+}
+
+.filter-box{
+    width: 75%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+h1{
+    color: #1d4ed8;
+}
+
+p{
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+select{
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+#productContainer{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.product-card{
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.18);
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.product-card:hover{
+    transform: scale(1.05);
+}

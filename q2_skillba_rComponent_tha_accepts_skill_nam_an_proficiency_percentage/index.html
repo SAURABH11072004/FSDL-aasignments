@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reusable Skill Bar Component</title>
+
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container mt-5">
+        
+        <div class="heading-section text-center mb-5">
+            <h1>Reusable Skill Bar Component</h1>
+            <p>Add any skill and represent proficiency visually</p>
+        </div>
+
+        <!-- Input Section -->
+        <div class="card p-4 shadow-lg input-card">
+            <div class="row g-3">
+                <div class="col-md-5">
+                    <input type="text" id="skillName" class="form-control" placeholder="Enter Skill Name">
+                </div>
+
+                <div class="col-md-5">
+                    <input type="number" id="skillPercent" class="form-control" placeholder="Enter Proficiency %" min="1" max="100">
+                </div>
+
+                <div class="col-md-2">
+                    <button class="btn btn-primary w-100" onclick="addSkillBar()">Add Skill</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skill Bars Display -->
+        <div class="mt-5" id="skillContainer">
+
+            <!-- Default Skill Components -->
+            <div class="skill-box">
+                <div class="d-flex justify-content-between">
+                    <span>HTML</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar bg-success" style="width:90%">90%</div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <div class="d-flex justify-content-between">
+                    <span>CSS</span>
+                    <span>80%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar bg-info" style="width:80%">80%</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

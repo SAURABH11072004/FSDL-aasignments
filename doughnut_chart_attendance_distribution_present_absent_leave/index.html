@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Doughnut Chart</title>
+
+    <script src="chart.js"></script>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            background: linear-gradient(to right, #dbeafe, #eff6ff);
+            margin: 0;
+            padding: 0;
+        }
+
+        h1{
+            color: #1d4ed8;
+            margin-top: 30px;
+        }
+
+        p{
+            color: #4b5563;
+            margin-bottom: 20px;
+        }
+
+        .main-box{
+            width: 70%;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 16px rgba(0,0,0,0.2);
+        }
+
+        .chart-box{
+            width: 400px;
+            margin: auto;
+        }
+
+        .summary{
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .card{
+            width: 150px;
+            padding: 15px;
+            border-radius: 12px;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .present{
+            background: green;
+        }
+
+        .absent{
+            background: red;
+        }
+
+        .leave{
+            background: orange;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Attendance Distribution Dashboard</h1>
+    <p>Pie / Doughnut Chart Visualization of Student Attendance</p>
+
+    <div class="main-box">
+
+        <div class="chart-box">
+            <canvas id="attendanceChart"></canvas>
+        </div>
+
+        <div class="summary">
+            <div class="card present">Present<br>75%</div>
+            <div class="card absent">Absent<br>15%</div>
+            <div class="card leave">Leave<br>10%</div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

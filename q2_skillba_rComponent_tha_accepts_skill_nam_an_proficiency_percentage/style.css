@@ -1,0 +1,38 @@
+body{
+    background: linear-gradient(to right, #eef2ff, #dbeafe);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.heading-section h1{
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+.heading-section p{
+    font-size: 18px;
+    color: #4b5563;
+}
+
+.input-card{
+    border-radius: 20px;
+    background: white;
+}
+
+.skill-box{
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+}
+
+.progress{
+    height: 28px;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+.progress-bar{
+    font-weight: bold;
+    line-height: 28px;
+}

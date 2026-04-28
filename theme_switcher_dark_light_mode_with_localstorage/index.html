@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Switcher</title>
+
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="pageBody">
+
+    <div class="container mt-5">
+
+        <div class="text-center mb-5">
+            <h1 id="heading">Dark / Light Theme Switcher</h1>
+            <p id="subtext">Toggle interface theme and save user preference using localStorage</p>
+        </div>
+
+        <div class="card shadow-lg p-5 text-center main-card">
+            <h3>Welcome to FSDL Theme Dashboard</h3>
+            <p>This application remembers the selected theme even after page refresh.</p>
+
+            <button class="btn btn-primary mt-3 px-4" onclick="toggleTheme()" id="themeButton">
+                Switch Theme
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

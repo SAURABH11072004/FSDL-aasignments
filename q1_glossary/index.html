@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital HTML Glossary</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container mt-5">
+        
+        <!-- Heading -->
+        <div class="text-center mb-4">
+            <h1 class="main-title">Digital HTML Formatting Tags Glossary</h1>
+            <p class="subtitle">Search and Filter HTML Formatting Tags Dynamically</p>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="row justify-content-center mb-4">
+            <div class="col-md-8">
+                <input type="text" id="searchInput" class="form-control form-control-lg"
+                    placeholder="Search HTML Tag or Description..." onkeyup="filterTags()">
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="table-responsive shadow-lg rounded">
+            <table class="table table-bordered table-hover text-center align-middle" id="glossaryTable">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Sr No</th>
+                        <th>HTML Tag</th>
+                        <th>Description</th>
+                        <th>Example Output</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>&lt;b&gt;</td>
+                        <td>Displays text in bold format</td>
+                        <td><b>Bold Text</b></td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>&lt;i&gt;</td>
+                        <td>Displays text in italic style</td>
+                        <td><i>Italic Text</i></td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>&lt;u&gt;</td>
+                        <td>Underlines the text</td>
+                        <td><u>Underline Text</u></td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>&lt;mark&gt;</td>
+                        <td>Highlights important text</td>
+                        <td><mark>Marked Text</mark></td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>&lt;small&gt;</td>
+                        <td>Displays smaller text</td>
+                        <td><small>Small Text</small></td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td>&lt;del&gt;</td>
+                        <td>Shows deleted/strikethrough text</td>
+                        <td><del>Deleted Text</del></td>
+                    </tr>
+
+                    <tr>
+                        <td>7</td>
+                        <td>&lt;sup&gt;</td>
+                        <td>Superscript formatting</td>
+                        <td>X<sup>2</sup></td>
+                    </tr>
+
+                    <tr>
+                        <td>8</td>
+                        <td>&lt;sub&gt;</td>
+                        <td>Subscript formatting</td>
+                        <td>H<sub>2</sub>O</td>
+                    </tr>
+
+                    <tr>
+                        <td>9</td>
+                        <td>&lt;em&gt;</td>
+                        <td>Emphasized important text</td>
+                        <td><em>Emphasized</em></td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>&lt;strong&gt;</td>
+                        <td>Strongly important bold text</td>
+                        <td><strong>Strong Text</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Filtering System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="filter-box">
+        <h1>Product Filtering System</h1>
+        <p>Filter products according to selected category</p>
+
+        <select id="categorySelect" onchange="filterProducts()">
+            <option value="All">All Categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Books">Books</option>
+        </select>
+
+        <div id="productContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
